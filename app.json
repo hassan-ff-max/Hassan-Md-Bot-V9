@@ -1,0 +1,18 @@
+{
+  "name": "𝗛𝗔𝗦𝗦𝗔𝗡 𝗠𝗗 𝗕𝗢𝗧",
+  "description": "SESSION ID GENERATOR FOR WHATSAPP BOTS",
+  "logo": "https://i.ibb.co/Ng9PdyMK/jawadmd.jpg",
+  "repository": "https://github.com/hassan-ff-max/Hassan-Md-Bot-V9",
+  "keywords": ["@𝗛𝗮𝘀𝘀𝗮𝗻-𝗠𝗗"],
+  "success_url": "/", 
+  "buildpacks": [
+    { "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest" }
+  ],
+  "env": {      
+    "MESSAGE": {
+      "description": "Msg Attached With Session ID",
+      "value": "🔰 𝗕𝗬 || 𝗛𝗔𝗦𝗦𝗔𝗡 𝗙𝗙 𝗢𝗙𝗙𝗜𝗖𝗜𝗔𝗟 🔰",
+      "required": false 
+    }
+  }
+}
